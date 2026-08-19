@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Shiki emits both themes as CSS variables (defaultColor: false), so the
+   snippet follows the reader's system theme without a re-highlight. */
+.shiki,
+.shiki span {
+  color: var(--shiki-light);
+  background-color: var(--shiki-light-bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  .shiki,
+  .shiki span {
+    color: var(--shiki-dark);
+    background-color: var(--shiki-dark-bg);
+  }
+}
